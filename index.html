@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ezek Villamar | Resume</title>
+
+  <!-- INTERNAL CSS -->
+ 
+</head>
+
+<body>
+
+  <div class="resume">
+
+    <aside class="left">
+
+      <div class="profile-pic">
+        <img src="https://i.pinimg.com/736x/79/71/69/797169391bf8cb3859c6e518797108ed.jpg" alt="Profile Picture">
+
+      </div>
+
+      <h1>Ezekiel V. Matias</h1>
+      <p class="role">Information Technology</p>
+
+      <div class="section">
+        <h3>Contact</h3>
+        <p>Email: ezekielmatias09@email.com</p>
+        <p>Phone: 09651860627</p>
+        <p>Location: Villa Magat San Mateo Isabela</p>
+      </div>
+
+        <div class="section">
+        <h3>Education</h3>
+        <p>Primary: Villa Magat Elementary School</p>
+        <p>Secondary: Eveland Christian College</p>
+        <p>Tertiary: Isabela State University</p>
+      </div>
+
+      <div class="section">
+        <h3>Skills</h3>
+        <ul>
+          <li>Basic: HTML / CSS</li>
+          <li>Basic: Flutter</li>
+          <li>Basic: Ionic Vue</li>
+          <li>Basic: MySQL</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="right">
+      <section>
+        <h2>Profile</h2>
+        <p>
+        Motivated Web and Mobile Application Development student with practical experience 
+        through laboratory activities in web and mobile application development.
+        </p>
+      </section>
+
+      <section>
+        <h2>Certification</h2>
+        <div class="item">
+          <h4> Introduction to CyberSecurity</h4>
+          <p>Online Course/Nwetworking</p>
+          <span>2024</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="item">
+          <h4>Digital Farm Management & Tobacco Curing System</h4>
+          <p>Web and mobile-based monitoring and management system.</p>
+        </div>
+
+        <div class="item">
+          <h4>Voting System</h4>
+          <p>CRUD-based voting system with authentication and dashboard.</p>
+        </div>
+        <div class="item">
+          <h4>Fish Farm management System</h4>
+          <p>Web and mobile-based monitoring and management system for Fish Pond farm.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+        <div class="item">
+          <h4>Student Developer</h4>
+          <p>Academic & Personal Projects</p>
+          <span>2023 – Present</span>
+
+          <h4>SPES</h4>
+          <p>SPES Clerk Officer</p>
+          <span>2024-2025</span>
+          <h2>Organization</h2>
+          <span>JPCS</span>
+          
+        </div>
+      </section>
+    </main>
+
+  </div>
+   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #eaeaea;
+      padding: 40px;
+    }
+
+    /* RESUME CONTAINER */
+    .resume {
+      max-width: 1000px;
+      margin: auto;
+      background: #ffffff;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+
+    /* LEFT COLUMN */
+    .left {
+      background: #6c63ff;
+      color: #ffffff;
+      padding: 40px;
+    }
+
+    /* PROFILE PICTURE */
+    .profile-pic {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-pic img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #ffffff;
+    }
+
+    .left h1 {
+      font-size: 32px;
+      margin-bottom: 5px;
+    }
+
+    .role {
+      font-size: 14px;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .left h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid rgba(255,255,255,0.4);
+      padding-bottom: 5px;
+    }
+
+    .left p,
+    .left li {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .left ul {
+      list-style: none;
+    }
+
+    /* RIGHT COLUMN */
+    .right {
+      padding: 40px;
+    }
+
+    .right section {
+      margin-bottom: 35px;
+    }
+
+    .right h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+      color: #6c63ff;
+    }
+
+    .item {
+      margin-bottom: 15px;
+    }
+
+    .item h4 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .item p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .item span {
+      font-size: 12px;
+      color: #888;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .resume {
+        grid-template-columns: 1fr;
+      }
+
+      body {
+        padding: 15px;
+      }
+    }
+  </style>
+
+</body>
+</html>
